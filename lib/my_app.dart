@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'my_home_page.dart';
+import 'screens/my_home_page.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -25,9 +25,11 @@ class MyApp extends StatelessWidget {
         //
         // This works for code too, not just values: Most code changes can be
         // tested with just a hot reload.
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromRGBO(241, 210, 68, 1)),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color.fromARGB(255, 99, 199, 5),
+        ),
       ),
-      home: const MyHomePage(title: 'Your Habbit Sreaks'),
+      home: const MyHomePage(title: 'Your Habit Streaks'),
     );
   }
 }
